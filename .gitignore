@@ -1,0 +1,15 @@
+keys/
+*.pem
+*.key
+
+data/
+archive/
+
+venv_pr/
+venv/
+env/
+
+logs/
+__pycache__/
+*.pyc
+.DS_Store
